@@ -2,6 +2,8 @@
 
 I build iOS and full-stack TypeScript apps. My current project is Flux TV Player, a commercial iOS app I shipped on the App Store.
 
+By the time I ship one project, the next one already has a `README.md`.
+
 ## Selected work
 
 - **Flux TV Player** — A media player for personal playlists. The [engineering showcase](https://github.com/sid4nnn/flux-showcase) includes runnable TypeScript samples for playlist parsing, programme guides, and SQLite catalogue queries. [App Store](https://apps.apple.com/us/app/flux-tv-player/id6760364318)
